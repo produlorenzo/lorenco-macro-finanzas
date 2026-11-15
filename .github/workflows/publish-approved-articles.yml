@@ -1,0 +1,76 @@
+name: Publish approved Lorenço article package
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'incoming/approved/*.zip'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lorenco-approved-publications
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Validate and extract approved packages
+        run: |
+          python3 - <<'PY'
+          import pathlib, zipfile, subprocess, sys
+          root=pathlib.Path('.')
+          packages=sorted(pathlib.Path('incoming/approved').glob('*.zip'))
+          if not packages:
+              print('No approved packages found.')
+              sys.exit(0)
+          staged=[]
+          for package in packages:
+              with zipfile.ZipFile(package) as z:
+                  entries=[x for x in z.infolist() if not x.is_dir()]
+                  if not entries or len(entries)>15:
+                      raise ValueError(f'Invalid package size: {package}')
+                  names=[x.filename for x in entries]
+                  if len(names)!=len(set(names)) or not any(n.startswith('content/notas/') and n.endswith('.mdx') for n in names):
+                      raise ValueError(f'Missing MDX or duplicate paths: {package}')
+                  for entry in entries:
+                      name=entry.filename
+                      p=pathlib.PurePosixPath(name)
+                      if (p.is_absolute() or '..' in p.parts or '\\' in name or
+                          not (name.startswith('content/notas/') and name.endswith('.mdx') or
+                               name.startswith('public/images/notas/') and name.lower().endswith(('.jpg','.jpeg','.png','.webp','.svg')))):
+                          raise ValueError(f'Forbidden file path: {name}')
+                      if entry.file_size>12_000_000:
+                          raise ValueError(f'Oversized file: {name}')
+                      target=root/name
+                      if target.exists():
+                          raise ValueError(f'Refusing to overwrite existing file: {name}')
+                  for entry in entries:
+                      target=root/entry.filename
+                      target.parent.mkdir(parents=True,exist_ok=True)
+                      target.write_bytes(z.read(entry))
+                      staged.append(entry.filename)
+              staged.append(str(package))
+          subprocess.run(['git','add','--',*staged],check=True)
+          PY
+      - name: Verify project build
+        run: |
+          npm ci
+          npm run build
+      - name: Commit approved package
+        run: |
+          if git diff --cached --quiet; then
+            echo "No files to publish"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish approved Lorenço editorial package"
+          git push
