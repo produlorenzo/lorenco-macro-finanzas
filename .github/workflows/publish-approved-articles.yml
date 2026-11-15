@@ -57,7 +57,7 @@ jobs:
                       target.parent.mkdir(parents=True,exist_ok=True)
                       target.write_bytes(z.read(entry))
                       staged.append(entry.filename)
-              staged.append(str(package))
+              subprocess.run(['git','rm','-f','--',str(package)],check=True)
           subprocess.run(['git','add','--',*staged],check=True)
           PY
       - name: Verify project build
