@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="532.8pt" height="262.8pt" viewBox="0 0 532.8 262.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 262.8 
+L 532.8 262.8 
+L 532.8 0 
+L 0 0 
+z
+" style="fill: #fcfbf7"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 66.6 194.472 
+L 492.84 194.472 
+L 492.84 70.956 
+L 66.6 70.956 
+z
+" style="fill: #fcfbf7"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4f6172" x="182.847273" y="210.830281" transform="rotate(-0 182.847273 210.830281)">Enero de 2026</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4f6172" x="376.592727" y="210.830281" transform="rotate(-0 376.592727 210.830281)">Julio de 2026</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_3">
+      <path d="M 66.6 194.472 
+L 492.84 194.472 
+" clip-path="url(#p8c7cfc166c)" style="fill: none; stroke: #d8e0e4; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #22364a" x="58.6" y="198.651141" transform="rotate(-0 58.6 198.651141)">0%</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_5">
+      <path d="M 66.6 160.162 
+L 492.84 160.162 
+" clip-path="url(#p8c7cfc166c)" style="fill: none; stroke: #d8e0e4; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #22364a" x="58.6" y="164.341141" transform="rotate(-0 58.6 164.341141)">10%</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_7">
+      <path d="M 66.6 125.852 
+L 492.84 125.852 
+" clip-path="url(#p8c7cfc166c)" style="fill: none; stroke: #d8e0e4; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #22364a" x="58.6" y="130.031141" transform="rotate(-0 58.6 130.031141)">20%</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_9">
+      <path d="M 66.6 91.542 
+L 492.84 91.542 
+" clip-path="url(#p8c7cfc166c)" style="fill: none; stroke: #d8e0e4; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #22364a" x="58.6" y="95.721141" transform="rotate(-0 58.6 95.721141)">30%</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 140.223273 194.472 
+L 225.471273 194.472 
+L 225.471273 109.7263 
+L 140.223273 109.7263 
+z
+" clip-path="url(#p8c7cfc166c)" style="fill: #8296aa"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 333.968727 194.472 
+L 419.216727 194.472 
+L 419.216727 91.542 
+L 333.968727 91.542 
+z
+" clip-path="url(#p8c7cfc166c)" style="fill: #b85c45"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 66.6 194.472 
+L 492.84 194.472 
+" clip-path="url(#p8c7cfc166c)" style="fill: none; stroke: #4f6172; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #22364a" x="182.847273" y="102.978344" transform="rotate(-0 182.847273 102.978344)">24,7%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #22364a" x="376.592727" y="84.794044" transform="rotate(-0 376.592727 84.794044)">30,0%</text>
+   </g>
+  </g>
+  <g id="text_9">
+   <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #22364a" x="25.5744" y="27.594" transform="rotate(-0 25.5744 27.594)">Irregularidad crediticia de los PNFC</text>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4f6172" x="25.5744" y="49.932" transform="rotate(-0 25.5744 49.932)">+5,3 puntos porcentuales en seis meses</text>
+  </g>
+  <g id="text_11">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4f6172" x="25.5744" y="243.09" transform="rotate(-0 25.5744 243.09)">Fuente: BCRA, noviembre de 2026.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8c7cfc166c">
+   <rect x="66.6" y="70.956" width="426.24" height="123.516"/>
+  </clipPath>
+ </defs>
+</svg>
