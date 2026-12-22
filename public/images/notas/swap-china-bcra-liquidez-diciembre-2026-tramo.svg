@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-labelledby="title desc">
+  <title id="title">Swap chino: uso del tramo activado</title>
+  <desc id="desc">En miles de millones de yuanes: 12 utilizados y 23 disponibles, sobre 35 activados. Equivalentes en dólares: 1.788 y 3.428 millones.</desc>
+  <rect width="800" height="430" rx="12" fill="#f8f7f3"/>
+  <g font-family="Arial, sans-serif" fill="#1d3341">
+    <text x="45" y="55" font-size="29" font-weight="700">Swap chino: uso del tramo activado</text>
+    <text x="45" y="88" font-size="20" fill="#53636a">21 de diciembre de 2026 · miles de millones de yuanes</text>
+    <text x="45" y="136" font-size="22" font-weight="700">Total activado: 35</text>
+    <rect x="45" y="156" width="240" height="100" fill="#397585"/>
+    <rect x="285" y="156" width="460" height="100" fill="#d1dce0"/>
+    <text x="165" y="217" text-anchor="middle" font-size="39" fill="#fff" font-weight="700">12</text>
+    <text x="515" y="217" text-anchor="middle" font-size="39" font-weight="700">23</text>
+    <text x="165" y="291" text-anchor="middle" font-size="23" font-weight="700">Utilizados</text>
+    <text x="515" y="291" text-anchor="middle" font-size="23" font-weight="700">Disponibles</text>
+    <text x="165" y="322" text-anchor="middle" font-size="18">USD 1.788 millones</text>
+    <text x="515" y="322" text-anchor="middle" font-size="18">USD 3.428 millones</text>
+    <text x="45" y="371" font-size="17" fill="#53636a">El gráfico representa el tramo activado, no el acuerdo total de 130.</text>
+    <text x="45" y="399" font-size="17" fill="#53636a">Fuente: BCRA, comunicado del 21/12/2026. Equivalencias informadas.</text>
+  </g>
+</svg>
