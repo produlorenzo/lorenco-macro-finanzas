@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="565" viewBox="0 0 900 565" role="img" aria-labelledby="titulo desc">
+<title id="titulo">Cuenta corriente: saldos por componente</title>
+<desc id="desc">En millones de USD, tercer trimestre 2025 y 2026. Bienes 4348 y 8455; servicios -2679 y -2979; ingreso primario -4276 y -5414; ingreso secundario 506 y 728; total -2100 y 790.</desc>
+<rect width="900" height="565" rx="8" fill="#FAFAF9"/>
+<g font-family="Arial, sans-serif">
+<text x="18" y="33" fill="#253447" font-size="26" font-weight="700">Cuenta corriente: saldos por componente</text>
+<text x="18" y="61" fill="#475569" font-size="17">Tercer trimestre, millones de USD</text>
+<rect x="18" y="82" width="20" height="16" fill="#8296AA"/><text x="45" y="96" fill="#253447" font-size="17">2025</text>
+<rect x="120" y="82" width="20" height="16" fill="#397585"/><text x="147" y="96" fill="#253447" font-size="17">2026</text>
+<line x1="470" y1="117" x2="470" y2="493" stroke="#64748B" stroke-width="1.4"/>
+<text x="470" y="112" text-anchor="middle" fill="#64748B" font-size="16">0</text>
+<line x1="18" y1="432" x2="882" y2="432" stroke="#D2D6D9"/>
+<text x="18" y="162" font-size="19" font-weight="500" fill="#253447">Bienes</text><rect x="470.000" y="133" width="165.224" height="21" rx="2" fill="#8296AA"/><text x="642.224" y="149" text-anchor="start" font-size="17" fill="#253447">+4.348</text><rect x="470.000" y="159" width="321.290" height="21" rx="2" fill="#397585"/><text x="798.290" y="175" text-anchor="start" font-size="17" fill="#253447">+8.455</text>
+<text x="18" y="239" font-size="19" font-weight="500" fill="#253447">Servicios</text><rect x="368.198" y="210" width="101.802" height="21" rx="2" fill="#8296AA"/><text x="361.198" y="226" text-anchor="end" font-size="17" fill="#253447">−2.679</text><rect x="356.798" y="236" width="113.202" height="21" rx="2" fill="#397585"/><text x="349.798" y="252" text-anchor="end" font-size="17" fill="#253447">−2.979</text>
+<text x="18" y="316" font-size="19" font-weight="500" fill="#253447">Ingreso primario</text><rect x="307.512" y="287" width="162.488" height="21" rx="2" fill="#8296AA"/><text x="300.512" y="303" text-anchor="end" font-size="17" fill="#253447">−4.276</text><rect x="264.268" y="313" width="205.732" height="21" rx="2" fill="#397585"/><text x="257.268" y="329" text-anchor="end" font-size="17" fill="#253447">−5.414</text>
+<text x="18" y="393" font-size="19" font-weight="500" fill="#253447">Ingreso secundario</text><rect x="470.000" y="364" width="19.228" height="21" rx="2" fill="#8296AA"/><text x="496.228" y="380" text-anchor="start" font-size="17" fill="#253447">+506</text><rect x="470.000" y="390" width="27.664" height="21" rx="2" fill="#397585"/><text x="504.664" y="406" text-anchor="start" font-size="17" fill="#253447">+728</text>
+<text x="18" y="470" font-size="19" font-weight="700" fill="#253447">Cuenta corriente</text><rect x="390.200" y="441" width="79.800" height="21" rx="2" fill="#8296AA"/><text x="383.200" y="457" text-anchor="end" font-size="17" fill="#253447">−2.100</text><rect x="470.000" y="467" width="30.020" height="21" rx="2" fill="#397585"/><text x="507.020" y="483" text-anchor="start" font-size="17" fill="#253447">+790</text>
+<text x="18" y="537" fill="#475569" font-size="16">Fuente: INDEC, Balanza de pagos, 3.er trimestre de 2026, cuadro I.2.</text>
+<text x="18" y="557" fill="#475569" font-size="14">Datos provisorios. Totales sujetos a redondeo.</text>
+</g></svg>
